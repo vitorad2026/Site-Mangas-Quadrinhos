@@ -18,20 +18,48 @@ document.addEventListener('DOMContentLoaded', function () {
 // TEMA CLARO E ESCURO
 document.addEventListener('DOMContentLoaded', function () {
 
-    const switcher = document.querySelector('.tema');
+    const botoesTema = document.querySelectorAll('.tema');
 
-    if (switcher) {
-        switcher.addEventListener('click', function () {
+    // Recupera o tema salvo
+    const temaSalvo = localStorage.getItem('tema') || 'escuro';
 
-            const modoEscuro = document.body.classList.toggle('tema-escuro');
+    function aplicarTema(tema) {
+        document.body.classList.toggle('tema-claro', tema === 'claro');
+        document.body.classList.toggle('tema-escuro', tema === 'escuro');
 
-            document.body.classList.toggle('tema-claro', !modoEscuro);
+        // Atualiza todos os botões de tema da página
+        botoesTema.forEach(botao => {
+            botao.textContent = tema === 'escuro' ? '☼' : '☽';
 
-            this.textContent = modoEscuro ? '☼' : '☽';
+            botao.setAttribute(
+                'aria-label',
+                tema === 'escuro'
+                    ? 'Ativar tema claro'
+                    : 'Ativar tema escuro'
+            );
         });
     }
 
+    // Aplica o tema salvo ao abrir a página
+    aplicarTema(temaSalvo);
+
+    // Alterna entre os temas
+    botoesTema.forEach(botao => {
+        botao.addEventListener('click', function () {
+
+            const temaAtual = document.body.classList.contains('tema-claro')
+                ? 'claro'
+                : 'escuro';
+
+            const novoTema = temaAtual === 'escuro' ? 'claro' : 'escuro';
+
+            localStorage.setItem('tema', novoTema);
+            aplicarTema(novoTema);
+        });
+    });
+
 });
+
 
 // CARROSSEL DOS CARDS
 document.addEventListener('DOMContentLoaded', function () {

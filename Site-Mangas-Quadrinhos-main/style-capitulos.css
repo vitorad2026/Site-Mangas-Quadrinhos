@@ -22,6 +22,103 @@
     transition: 0.25s ease-in-out;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+/* ==================================
+   CAPÍTULOS - TEMA CLARO
+================================== */
+
+body.tema-claro .capitulo-linha {
+    background-color: #ffffff;
+    border: 1px solid #dedee8;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+body.tema-claro .capitulo-linha:hover {
+    background-color: #f0f0f8;
+    border-color: #ff4800;
+}
+
+body.tema-claro .capitulo-numero {
+    color: #ff4800;
+}
+
+body.tema-claro .capitulo-link h3 {
+    color: #292638;
+}
+
+body.tema-claro .capitulo-link p {
+    color: #777487;
+}
+
+body.tema-claro .ler {
+    background-color: #ff4800;
+    color: #ffffff;
+}
+
+body.tema-claro .ler:hover {
+    background-color: #e13f00;
+}
+
+
+/* RESPONSIVIDADE DOS CAPÍTULOS */
+
+@media (max-width: 768px) {
+
+    .lista-capitulos {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .capitulo-linha {
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        gap: 10px;
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .capitulo-numero {
+        font-size: 0.9rem;
+    }
+
+    .capitulo-link h3 {
+        font-size: 0.9rem;
+        overflow-wrap: anywhere;
+    }
+
+    .capitulo-link p {
+        font-size: 0.8rem;
+    }
+
+    .ler {
+        font-size: 0.85rem;
+        padding: 12px 15px;
+    }
+
+    .capitulo-linha:hover {
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
 .capitulo-linha:hover {
     border-color: #00ff88;
     transform: translateY(-3px);
