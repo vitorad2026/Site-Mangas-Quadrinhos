@@ -1,0 +1,781 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Darker+Grotesque:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.bangers-regular {
+    font-family: "Bangers", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+/* ==================================
+   TEMA CLARO
+================================== */
+
+body.tema-claro {
+    background-color: #f4f5f9;
+    color: #242333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Cabeçalho */
+
+body.tema-claro .header-conteiner {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dedee8;
+    border-radius: 50px;
+    border-bottom: #333 solid 3px;
+    border-top: #333 solid 2px;
+    border-left: #333 solid 1px;
+    border-right: #333 solid 1px;
+    margin-left: 44px;
+    margin-right: 44px;
+    padding: 20px 30px;
+}
+
+body.tema-claro .header-conteiner h1 {
+    color: #292638;
+
+}
+
+/* Menu */
+
+body.tema-claro .menu {
+    background-color: #ffffff;
+}
+
+body.tema-claro .menu a {
+    color: #292638;
+}
+
+body.tema-claro .menu a:hover {
+    color: #ff4800;
+}
+
+/* Seções */
+
+body.tema-claro main {
+    color: #292638;
+}
+
+body.tema-claro h2,
+body.tema-claro .section-header h2 {
+    color: #292638;
+}
+
+/* Cards de destaque */
+
+body.tema-claro .destaque-card {
+    background-color: #ffffff;
+    color: #292638;
+    border: 1px solid #e2e2eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+body.tema-claro .destaque-info h3 {
+    color: #292638;
+}
+
+body.tema-claro .destaque-info p {
+    color: #555467;
+}
+
+/* Cards da página inicial */
+
+body.tema-claro .card-semana {
+    background-color: #ffffff;
+    color: #292638;
+    border: 1px solid #e2e2eb;
+}
+
+body.tema-claro .card-semana h3,
+body.tema-claro .card-semana p {
+    color: #292638;
+}
+
+/* Botões */
+
+body.tema-claro .tema {
+    background-color: #292638;
+    color: #ffffff;
+    border: none;
+}
+
+body.tema-claro .btn-menu {
+    color: #292638;
+}
+
+body.tema-claro .btn-ler {
+    color: #ffffff;
+}
+
+/* ==================================
+   TEMA CLARO - OUTROS ELEMENTOS
+================================== */
+
+body.tema-claro .menu-opcoes {
+    background-color: #ffffff;
+    border-color: #dedee8;
+}
+
+body.tema-claro .menu-opcoes a {
+    color: #292638;
+}
+
+body.tema-claro .catalogo {
+    color: #292638;
+}
+
+body.tema-claro .manga {
+    background-color: #ffffff;
+    color: #292638;
+}
+
+/* Transição */
+
+body.tema-claro .destaque-card,
+body.tema-claro .card-semana,
+body.tema-claro .capitulo-linha,
+body.tema-claro .menu,
+body.tema-claro .header-conteiner {
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+
+
+
+
+
+
+body {
+    background-color: #121214;
+    color: #e1e1e6;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+
+.logo {
+    width: 75px;
+    height: auto;
+    border-radius: 100%;
+    object-fit: cover;
+    border: 2px solid #0073ff;
+}
+
+
+/* header {
+  border-bottom: 1px solid #29292e;
+} */
+
+.header-conteiner {
+    color: #00ff88;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #121214;
+    font-family: 'Bangers';
+    border-radius: 50px;
+    border-bottom: #333 solid 3px;
+    border-top: #333 solid 2px;
+    border-left: #333 solid 1px;
+    border-right: #333 solid 1px;
+    margin-left: 44px;
+    margin-right: 44px;
+}
+
+h1 {
+    font-family: 'Bangers', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* BOTÃO DO SITE. */
+
+:root {
+    --preto: #000000;
+    --azul: rgb(255, 72, 0);
+    --branco: #ffffff;
+    --verde: #0f0;
+
+
+    --cor-do-fundo: var(--branco);
+    --cor-da-fonte: var(--preto);
+    --corFundoBotao: var(--azul);
+    --corFonteBotao: var(--preto);
+}
+
+
+
+.tema {
+    --cor-do-fundo: var(--branco);
+    --cor-da-fonte: var(--preto);
+    --corFundoBotao: var(--azul);
+    --corFonteBotao: var(--preto);
+    background-color: #ffffff;
+    min-width: 90px;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    border: none;
+    font-size: 15px;
+}
+
+.tema-claro {
+    --cor-do-fundo: var(--branco);
+    --cor-da-fonte: var(--preto);
+    --corFundoBotao: var(--azul);
+    --corFonteBotao: var(--preto);
+    background-color: var(--branco);
+    min-width: 90px;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    border: none;
+    font-size: 15px;
+}
+
+.btn:hover {
+
+    color: var(--corFonteBotao);
+    background-color: yellow;
+    min-width: 90px;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 16px;
+    transition: background-color .3s, color .3s;
+}
+
+
+.btn {
+    color: var(--corFonteBotao);
+    background-color: var(--corFundoBotao);
+    min-width: 90px;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: 22px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 16px;
+    transition: background-color .3s, color .3s;
+}
+
+
+
+
+
+
+
+
+.btn-menu {
+    font-size: 2.5rem;
+    background: #333;
+    border: 1px solid #333;
+    border-radius: 28px;
+    cursor: pointer;
+    color: white;
+    padding: 15px 20px;
+}
+
+.menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: #333;
+    padding: 20px 30px;
+    border: 1px solid white;
+    border-radius: 28px;
+    width: fit-content;
+    margin-left: auto;
+
+}
+
+
+.menu a {
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 28px;
+}
+
+.menu a:hover {
+    color: orangered;
+}
+
+/* quand menu estiver aberto */
+.menu.ativo {
+    display: flex;
+    border-radius: 22px;
+}
+
+
+
+#popular-semana {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 20px;
+}
+
+#popular-semana h2 {
+    color: #00ff88;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+.destaque-card {
+    display: flex;
+    background-color: #1a1c23;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #00ff88;
+    max-width: 1600px;
+    width: 75%;
+    height: 75%;
+}
+
+.destaque-card img {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+}
+
+.destaque-info {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tag-destaque {
+    background-color: rgba(0, 179, 126, 0.15);
+    color: #00b37e;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 4px;
+    width: fit-content;
+    margin-bottom: 10px;
+}
+
+.destaque-info h3 {
+    color: white;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.destaque-info p {
+    color: #aaa;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.btn-ler {
+    background-color: #00ff88;
+    color: #000;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    width: fit-content;
+    transition: 0.3s;
+
+}
+
+.btn-ler:hover {
+    background-color: #00cc6a;
+}
+
+
+#mangas,
+#quadrinhos {
+    margin: 40px 30px;
+}
+
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.section-header h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.ver-mais {
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ver-mais:hover {
+    text-decoration: underline;
+    color: #00cc6a;
+}
+
+
+.card-box {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 10px 5px 20px;
+    cursor: grab;
+}
+
+.card-box::-webkit-scrollbar {
+    display: none;
+}
+
+.card-semana {
+    flex: 0 0 210px;
+    max-width: 210px;
+    width: 210px;
+    background-color: rgba(83, 65, 105, 0.705);
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    border: 2px solid rgb(0, 140, 255);
+    box-shadow: rgba(72, 73, 73, 0.623) 0px 1px 4px;
+    cursor: pointer;
+}
+
+.des {
+    font-size: 0.85rem;
+    color: #ddd;
+    text-align: center;
+    color: rgb(255, 111, 0);
+}
+
+.card-semana img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.card-info {
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.card-info h3 {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.card-info p {
+    font-size: 0.85rem;
+    color: #ddd;
+    text-align: center;
+}
+
+/* Zoom das imagens somente no tema claro */
+body.tema-claro .destaque-card img {
+    transition: transform 0.4s ease;
+}
+
+body.tema-claro .destaque-card img:hover {
+    transform: scale(1.05);
+}
+
+
+
+.card-semana:hover {
+    transform: scale(1.05);
+    background-color: rgb(81, 163, 230);
+    box-shadow: rgba(72, 73, 73, 0.685) 0px 1px 15px;
+}
+
+.link-pg {
+    text-decoration: none;
+
+}
+
+
+
+.carrossel-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+
+
+.seta {
+    position: absolute;
+    z-index: 2;
+    width: 45px;
+    height: 65px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.seta:hover {
+    background-color: #00ff88;
+    color: black;
+}
+
+.seta-esquerda {
+    left: 0;
+}
+
+.seta-direita {
+    right: 0;
+}
+
+
+
+.carrossel-container .card-box {
+    padding-left: 55px;
+    padding-right: 55px;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .card-semana {
+        flex: 0 0 160px;
+        max-width: 160px;
+        width: 160px;
+    }
+
+    .card-semana img {
+        height: 220px;
+    }
+
+    .seta {
+        width: 35px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .carrossel-container .card-box {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+
+/*CELULAR  */
+
+
+@media (max-width: 768px) {
+
+
+    .header-conteiner {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .header-conteiner h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .btn-menu {
+        font-size: 1.5rem;
+        padding: 8px 12px;
+        border-radius: 12px;
+    }
+
+
+
+    .menu {
+        width: 100%;
+        border-radius: 0;
+        padding: 15px;
+        gap: 15px;
+    }
+
+
+
+    #popular-semana {
+        margin: 20px 12px;
+    }
+
+    #popular-semana h2 {
+        font-size: 1.3rem;
+    }
+
+    .destaque-card {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        height: auto;
+    }
+
+    .destaque-card img {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+        margin-top: 15px;
+        border-radius: 10px;
+    }
+
+    .destaque-info {
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .destaque-info h3 {
+        font-size: 1.8rem;
+    }
+
+    .destaque-info p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .btn-ler {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    /* SEÇÕES */
+
+    #mangas,
+    #quadrinhos {
+        margin: 25px 12px;
+    }
+
+    .section-header {
+        gap: 10px;
+    }
+
+    .section-header h2 {
+        font-size: 1.2rem;
+    }
+
+    .ver-mais {
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    /* CARROSSEL */
+
+    .carrossel-container {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .carrossel-container .card-box {
+        width: 100%;
+        min-width: 0;
+        gap: 12px;
+        padding: 10px 0 15px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+
+    .card-semana {
+        flex: 0 0 145px;
+        width: 145px;
+        max-width: 145px;
+        padding: 8px;
+        scroll-snap-align: start;
+    }
+
+    .card-semana img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .card-info h3 {
+        font-size: 0.9rem;
+    }
+
+    .card-info p {
+        font-size: 0.8rem;
+    }
+
+    .card-semana:hover {
+        transform: none;
+    }
+
+
+
+    .seta {
+        display: none;
+    }
+
+
+
+    img {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 20px 12px;
+        text-align: center;
+        font-size: 0.85rem;
+    }
+}
+
+
+
+@media (max-width: 360px) {
+
+    .header-conteiner h1 {
+        font-size: 1.2rem;
+    }
+
+    .card-semana {
+        flex: 0 0 125px;
+        width: 125px;
+        max-width: 125px;
+    }
+
+    .card-semana img {
+        height: 170px;
+    }
+
+    .section-header h2 {
+        font-size: 1rem;
+    }
+}
