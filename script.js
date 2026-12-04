@@ -136,3 +136,8 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 });
+
+function aplicarTema(tema) {
+    document.body.classList.toggle('tema-claro', tema === 'claro');
+    document.body.classList.toggle('tema-escuro', tema === 'escuro');
+}

@@ -44,7 +44,7 @@ body.tema-claro .header-conteiner {
 }
 
 body.tema-claro .header-conteiner h1 {
-    color: #292638;
+    color: #00ff88;
 
 }
 
@@ -55,7 +55,7 @@ body.tema-claro .menu {
 }
 
 body.tema-claro .menu a {
-    color: #292638;
+    color: #00ff88;
 }
 
 body.tema-claro .menu a:hover {
@@ -73,13 +73,23 @@ body.tema-claro .section-header h2 {
     color: #292638;
 }
 
+body.tema-claro .ver-mais {
+    color: #ff5e00;
+}
+
+body.tema-claro .ver-mais:hover {
+    color: #00ff88;
+}
+
+
+
 /* Cards de destaque */
 
 body.tema-claro .destaque-card {
     background-color: #ffffff;
     color: #292638;
-    border: 1px solid #e2e2eb;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    border: 1px solid #ff5e00;
+    box-shadow: 0 4px 15px rgba(241, 3, 3, 0.07);
 }
 
 body.tema-claro .destaque-info h3 {
@@ -95,7 +105,7 @@ body.tema-claro .destaque-info p {
 body.tema-claro .card-semana {
     background-color: #ffffff;
     color: #292638;
-    border: 1px solid #e2e2eb;
+    border: 1px solid #ff5e00;
 }
 
 body.tema-claro .card-semana h3,
@@ -322,6 +332,7 @@ h1 {
 .menu.ativo {
     display: flex;
     border-radius: 22px;
+    border: 2px solid #4d4d4d;
 }
 
 
@@ -530,6 +541,9 @@ body.tema-claro .destaque-card img:hover {
     display: flex;
     align-items: center;
 }
+
+
+
 
 
 
@@ -757,6 +771,109 @@ body.tema-claro .destaque-card img:hover {
     }
 }
 
+
+.footer-animado {
+    width: 100%;
+    overflow: hidden;
+    background: #111;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    white-space: nowrap;
+}
+
+.footer-conteudo {
+    display: flex;
+    width: max-content;
+    gap: 30px;
+    animation: moverFooter 25s linear infinite;
+}
+
+.footer-conteudo span {
+    color: #00ff88;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+@keyframes moverFooter {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+/* ==================================
+   FOOTER ANIMADO
+================================== */
+
+.footer-animado {
+    width: 100%;
+    overflow: hidden;
+    background: #111;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    white-space: nowrap;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.footer-conteudo {
+    display: flex;
+    width: max-content;
+    gap: 30px;
+    animation: moverFooter 25s linear infinite;
+}
+
+.footer-conteudo span {
+    color: #00ff88;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes moverFooter {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ==================================
+   FOOTER - TEMA CLARO
+================================== */
+
+body.tema-claro .footer-animado {
+    background: #e8dfd2;
+    border-top: 1px solid #d5c5b2;
+    border-bottom: 1px solid #d5c5b2;
+}
+
+body.tema-claro .footer-conteudo span {
+    color: #d96b19;
+}
+
+/* ANIMAÇÃO */
+@keyframes moverFooter {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
 
 
 @media (max-width: 360px) {
